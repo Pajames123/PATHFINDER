@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pathfinder | Member Access</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+</head>
+<body>
+
+    <main class="login-page">
+        <div class="login-visual">
+            <div style="max-width: 500px;">
+                <span style="color: var(--gold); text-transform: uppercase; letter-spacing: 3px; font-weight: 600; font-size: 0.8rem;">Exclusive Access</span>
+                <h3 style="font-size: 3rem; color: var(--white); margin: 20px 0;">Welcome, Pathfinder.</h3>
+                <p style="color: #cbd5e1; font-size: 1.1rem; line-height: 1.8;">Access your personalized dashboard to track your mentorship hours, download advanced legal resources, and participate in Reform Lab dialogues.</p>
+                
+                <div style="margin-top: 40px; display: flex; gap: 20px; color: var(--gold); font-size: 1.5rem;">
+                    <i class="fas fa-shield-alt" title="Secure Portal"></i>
+                    <i class="fas fa-user-graduate" title="Academic Growth"></i>
+                    <i class="fas fa-gavel" title="Legal Reform"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="login-form-container">
+            <div class="login-card">
+                <a href="/" class="logo" style="display: block; margin-bottom: 50px;">Pathfinder</a>
+                
+                <h2 style="margin-bottom: 10px; font-family: 'Playfair Display';">Member Login</h2>
+                <p style="margin-bottom: 30px; color: var(--slate); font-size: 0.95rem;">Enter your institutional credentials to access the movement portal.</p>
+
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label class="form-label" for="email">Institutional Email</label>
+                        <input type="email" id="email" class="form-control" placeholder="name@university.edu" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="password">Password</label>
+                        <input type="password" id="password" class="form-control" placeholder="••••••••" required>
+                    </div>
+
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px;">
+                        <label style="font-size: 0.8rem; color: var(--slate); display: flex; align-items: center; gap: 8px; cursor: pointer;">
+                            <input type="checkbox"> Remember me
+                        </label>
+                        <a href="#" style="font-size: 0.8rem; color: var(--gold); text-decoration: none; font-weight: 600;">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="btn-primary" style="width: 100%;">Secure Access</button>
+                </form>
+
+                <p style="margin-top: 40px; font-size: 0.85rem; text-align: center; color: var(--slate);">
+                    Don't have an account? <br>
+                    <a href="#" style="color: var(--gold); text-decoration: none; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; display: inline-block; margin-top: 10px;">Apply to join the movement</a>
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <script src="/script.js"></script>
+</body>
+</html>

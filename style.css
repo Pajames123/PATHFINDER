@@ -1,0 +1,125 @@
+/* PATHFINDER MOVEMENT - Master Premium Stylesheet 
+    Refined Version: 9.0 (Certificate Generation & Print Support)
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+
+:root {
+    --navy: #0f172a;
+    --gold: #c2a35d;
+    --slate: #64748b;
+    --off-white: #f8fafc;
+    --white: #ffffff;
+    --border: #e2e8f0;
+    --success: #10b981;
+    --transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 1. Global Reset & Typography */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--white);
+    color: var(--navy);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
+
+/* 2. Digital Certificate Module */
+.certificate-preview-card {
+    background: var(--white);
+    padding: 80px;
+    border: 25px solid var(--navy);
+    outline: 8px solid var(--gold);
+    outline-offset: -20px;
+    position: relative;
+    max-width: 850px;
+    margin: 50px auto;
+    text-align: center;
+    box-shadow: 0 50px 100px rgba(15, 23, 42, 0.1);
+}
+
+.certificate-title {
+    font-size: 3.5rem;
+    color: var(--navy);
+    margin: 20px 0;
+    text-transform: uppercase;
+}
+
+.certificate-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8rem;
+    color: var(--gold);
+    border-bottom: 2px solid var(--border);
+    display: inline-block;
+    padding: 0 50px;
+    margin: 25px 0;
+}
+
+.certificate-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 60px;
+    padding: 0 40px;
+}
+
+.signature-line {
+    border-top: 1px solid var(--navy);
+    padding-top: 10px;
+    font-size: 0.8rem;
+    width: 180px;
+    color: var(--slate);
+}
+
+/* 3. Mentorship Logs & Tables */
+.log-container { background: var(--white); padding: 35px; border: 1px solid var(--border); margin-top: 30px; }
+.log-table { width: 100%; border-collapse: collapse; margin-top: 25px; }
+.log-table th { 
+    text-align: left; padding: 18px; background: var(--off-white); 
+    color: var(--slate); font-size: 0.7rem; text-transform: uppercase; 
+    letter-spacing: 1.5px; 
+}
+.log-table td { padding: 18px; border-bottom: 1px solid var(--border); font-size: 0.9rem; }
+
+/* 4. Dashboard Shell */
+.dashboard-container { display: grid; grid-template-columns: 280px 1fr; min-height: 100vh; }
+.dashboard-sidebar { background: var(--navy); padding: 40px 20px; position: sticky; top: 0; height: 100vh; }
+.sidebar-link {
+    display: flex; align-items: center; gap: 12px; color: #cbd5e1;
+    text-decoration: none; padding: 14px 20px; border-radius: 4px;
+}
+.sidebar-link:hover, .sidebar-link.active { background: rgba(255, 255, 255, 0.05); color: var(--gold); }
+
+/* 5. UI Elements & Forms */
+.form-control {
+    width: 100%; padding: 15px; border: 1px solid var(--border);
+    background: var(--off-white); transition: var(--transition);
+}
+.btn-primary {
+    padding: 16px 35px; background: var(--navy); color: var(--white);
+    border: none; font-weight: 600; text-transform: uppercase; cursor: pointer;
+}
+.btn-primary:hover { background: var(--gold); }
+
+/* 6. Print Optimization */
+@media print {
+    body { background: white; padding: 0; }
+    .dashboard-sidebar, .nav-bar, .btn-primary, footer, .no-print {
+        display: none !important;
+    }
+    .certificate-preview-card {
+        margin: 0;
+        box-shadow: none;
+        border-width: 15px;
+    }
+}
+
+/* 7. Responsive */
+@media (max-width: 992px) {
+    .dashboard-container { grid-template-columns: 1fr; }
+    .dashboard-sidebar { display: none; }
+    .certificate-preview-card { padding: 40px 20px; margin: 20px; }
+}
