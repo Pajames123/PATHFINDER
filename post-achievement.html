@@ -8,53 +8,65 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
 </head>
-<body style="background: var(--off-white);">
+<body class="admin-body">
 
     <nav class="nav-bar">
-        <a href="dashboard.html" class="logo">Admin Mission Control</a>
+        <div class="nav-brand">
+            <a href="dashboard.html" class="logo">Mission Control</a>
+            <span class="badge-admin">Admin Access</span>
+        </div>
         <div class="nav-links">
-            <a href="/" style="font-size: 0.8rem; letter-spacing: 1px;">View Public Site</a>
+            <a href="/" class="link-gold-sm"><i class="fas fa-external-link-alt"></i> Public Site</a>
         </div>
     </nav>
 
-    <main class="admin-posting-card">
-        <div class="admin-header">
-            <span class="status-badge"><i class="fas fa-check-circle"></i> Official Record</span>
-            <h2 style="font-family: 'Playfair Display'; margin-top: 10px;">Post a New Movement Milestone</h2>
+    <main class="admin-container">
+        <div class="glass-form-card">
+            <div class="admin-header-main">
+                <div class="header-icon"><i class="fas fa-scroll"></i></div>
+                <div class="header-text">
+                    <h2 class="display-title-sm">Movement Milestone</h2>
+                    <p class="subtitle-text">Authenticate and publish a permanent record of impact.</p>
+                </div>
+            </div>
+
+            <form id="achievementForm" class="premium-form">
+                <div class="form-group">
+                    <label class="form-label-gold">Achievement Title</label>
+                    <input type="text" id="milestoneTitle" class="form-control-premium" placeholder="e.g. 100L Welfare Bill Passed" required>
+                </div>
+
+                <div class="metric-input-grid">
+                    <div class="form-group">
+                        <label class="form-label-gold">Metric Value</label>
+                        <input type="number" id="milestoneValue" class="form-control-premium" placeholder="1500">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label-gold">Metric Label</label>
+                        <input type="text" id="milestoneLabel" class="form-control-premium" placeholder="Lives Touched">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label-gold">Detailed Impact Description</label>
+                    <textarea id="milestoneDesc" class="form-control-premium" rows="5" placeholder="Briefly describe the scope and outcome..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label-gold">Recognition Date</label>
+                    <input type="month" id="milestoneDate" class="form-control-premium" value="2026-01">
+                </div>
+
+                <div class="form-actions-premium">
+                    <button type="button" class="btn-outline-sm" onclick="window.location.href='dashboard.html'">
+                        <i class="fas fa-times"></i> Discard
+                    </button>
+                    <button type="submit" class="btn-gold-full">
+                        <i class="fas fa-check-double"></i> Authenticate & Post
+                    </button>
+                </div>
+            </form>
         </div>
-
-        <form id="achievementForm">
-            <div class="form-group">
-                <label class="form-label">Achievement Title</label>
-                <input type="text" id="milestoneTitle" class="form-control" placeholder="e.g. 100L Welfare Bill Passed" required>
-            </div>
-
-            <div class="metric-input-wrapper">
-                <div style="flex: 1;">
-                    <label class="form-label">Metric Value (Number)</label>
-                    <input type="number" id="milestoneValue" class="form-control" placeholder="1500" style="margin-bottom: 0;">
-                </div>
-                <div style="flex: 1;">
-                    <label class="form-label">Metric Label (Unit)</label>
-                    <input type="text" id="milestoneLabel" class="form-control" placeholder="Lives Touched" style="margin-bottom: 0;">
-                </div>
-            </div>
-
-            <div class="form-group">
-                <label class="form-label">Detailed Impact Description</label>
-                <textarea id="milestoneDesc" class="form-control" rows="5" placeholder="Describe the significance of this achievement..."></textarea>
-            </div>
-
-            <div class="form-group">
-                <label class="form-label">Milestone Date</label>
-                <input type="month" id="milestoneDate" class="form-control" value="2026-01">
-            </div>
-
-            <div style="display: flex; justify-content: flex-end; gap: 15px; border-top: 1px solid var(--border); padding-top: 30px; margin-top: 20px;">
-                <button type="button" class="btn-outline" onclick="window.location.href='dashboard.html'">Discard</button>
-                <button type="submit" class="btn-primary" style="background: var(--navy);">Authenticate & Post Milestone</button>
-            </div>
-        </form>
     </main>
 
     <script src="/script.js"></script>

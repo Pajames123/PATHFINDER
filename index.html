@@ -11,24 +11,25 @@
 <body>
 
     <header class="nav-bar">
-        <a href="#" class="logo">Pathfinder</a>
+        <a href="/" class="logo">Pathfinder</a>
         <nav class="nav-links">
             <a href="#about">About</a>
             <a href="#vault">The Vault</a>
             <a href="#impact">Outreach</a>
             <a href="#reform">Reform Lab</a>
-            <a href="#chronicle">Chronicles</a>
-            <a href="login.html" style="color: var(--gold);">Join Portal</a>
+            <a href="login.html" class="btn-gold-sm" style="margin-left: 20px;">Join Portal</a>
         </nav>
     </header>
 
     <main>
         <section class="hero">
             <div class="hero-content">
-                <span style="color: var(--gold); text-transform: uppercase; letter-spacing: 5px; font-weight: 600; font-size: 0.8rem;">Action and Movement</span>
-                <h1>A New Voice. A New Vision.</h1>
+                <span class="badge-gold">Action and Movement</span>
+                <h1>A New Voice.<br>A New Vision.</h1>
                 <p>Charting a course toward purposeful leadership and transformative engagement in the legal sphere and beyond.</p>
-                <a href="#vault" class="btn-gold" style="display:inline-block; margin-top: 20px; text-decoration: none;">Enter Mission Control</a>
+                <div style="margin-top: 40px;">
+                    <a href="#vault" class="btn-gold">Enter Mission Control</a>
+                </div>
             </div>
         </section>
 
@@ -47,21 +48,11 @@
             </div>
         </section>
 
-        <section id="about" class="chronicle-section">
-            <div style="display: flex; gap: 50px; align-items: center; flex-wrap: wrap;">
-                <div style="flex: 2; min-width: 300px;">
-                    <h2 style="font-size: 2.5rem; margin-bottom: 20px;">The Pathfinder Movement</h2>
-                    <p style="font-size: 1.1rem; margin-bottom: 20px;">A visionary student-led initiative committed to empowering law students through purposeful engagement and transformational leadership.</p>
-                    <p>Our bigger dream is to cut across all fields, advocating for purposeful leadership among young individuals from all spheres. We are passionate about charting new paths in student governance and legal innovation.</p>
-                </div>
-                <div style="flex: 1; min-width: 250px; border-left: 2px solid var(--gold); padding-left: 30px;">
-                    <h3 style="color: var(--gold); margin-bottom: 10px; font-family: 'Playfair Display';">Our Philosophy</h3>
-                    <p style="font-style: italic; color: var(--navy);">"A new voice, A new Vision. Bridging the gap between representation, action, and impact."</p>
-                </div>
-            </div>
-        </section>
-
         <section class="vision-container">
+            <div class="section-header" style="text-align: center; margin-bottom: 60px;">
+                <h2 style="color: var(--gold); font-size: 2.8rem;">The PATH Strategy</h2>
+                <p style="color: #cbd5e1;">A holistic framework for student governance and legal innovation.</p>
+            </div>
             <div class="vision-grid">
                 <div class="premium-card">
                     <span class="card-letter">P</span>
@@ -86,9 +77,23 @@
             </div>
         </section>
 
-        <section id="impact" class="chronicle-section" style="background: var(--off-white);">
-            <div class="section-header" style="text-align: center; margin-bottom: 50px;">
-                <h2 style="font-size: 2.5rem;">Community Outreach</h2>
+        <section id="about" class="chronicle-section">
+            <div class="about-flex">
+                <div class="about-text">
+                    <h2 class="section-title">The Pathfinder Movement</h2>
+                    <p class="lead-text">A visionary student-led initiative committed to empowering law students through purposeful engagement and transformational leadership.</p>
+                    <p>Our dream cuts across all fields, advocating for purposeful leadership among young individuals. We are passionate about charting new paths in student governance.</p>
+                </div>
+                <div class="about-quote">
+                    <h3 class="quote-title">Our Philosophy</h3>
+                    <p class="quote-text">"Bridging the gap between representation, action, and impact."</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="impact" class="outreach-section">
+            <div class="section-header-center">
+                <h2>Community Outreach</h2>
                 <p>Advocating for societal change and mentoring the next generation.</p>
             </div>
             <div class="outreach-grid">
@@ -110,65 +115,57 @@
         </section>
 
         <section id="vault" class="vault-section">
-            <div class="section-header" style="margin-bottom: 30px;">
-                <h2 style="font-size: 2.5rem;">The Resource Vault</h2>
-                <p>High-tier academic summaries and professional legal guides.</p>
+            <div class="vault-header">
+                <h2>The Resource Vault</h2>
+                <div class="search-container">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="vaultSearch" placeholder="Search summaries, guides, internships...">
+                </div>
             </div>
-            <div class="search-wrapper" style="margin-bottom: 30px; position: relative;">
-                <i class="fas fa-search" style="position: absolute; left: 20px; top: 50%; transform: translateY(-50%); color: var(--slate);"></i>
-                <input type="text" id="vaultSearch" class="form-control" placeholder="Search resources..." style="padding-left: 50px; border-radius: 50px; background: var(--off-white);">
-            </div>
+            
             <div class="filter-nav">
                 <button class="filter-btn active" data-filter="all">All</button>
                 <button class="filter-btn" data-filter="academic">Summaries</button>
                 <button class="filter-btn" data-filter="internship">Internships</button>
             </div>
+
             <div class="resource-list">
                 <div class="resource-item" data-category="academic">
                     <div class="resource-info">
                         <h4>Law of Tort Summary</h4>
                         <p>Duty of Care and Liability frameworks.</p>
                     </div>
-                    <a href="#" class="nav-links" style="color: var(--gold); font-weight: bold;">DOWNLOAD</a>
+                    <a href="#" class="download-link">DOWNLOAD <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
         </section>
 
         <section id="reform" class="chronicle-section" style="background: var(--off-white);">
-            <h2 style="font-size: 2.5rem; margin-bottom: 30px;">Reform Lab Tracker</h2>
+            <h2 class="section-title">Reform Lab Tracker</h2>
             <div class="kanban-board">
                 <div class="kanban-column">
                     <div class="column-header"><h3>In Progress</h3></div>
                     <div class="project-card">
-                        <span style="color: var(--gold); font-weight: bold; font-size: 0.7rem;">POLICY</span>
-                        <p style="font-weight: 600;">Library Hours Extension</p>
+                        <span class="tag-gold">POLICY</span>
+                        <p>Library Hours Extension</p>
                         <div class="progress-bar"><div class="progress-fill" style="width: 45%;"></div></div>
                     </div>
                 </div>
                 <div class="kanban-column">
                     <div class="column-header"><h3>Achieved</h3></div>
-                    <div class="project-card" style="border-top: 3px solid var(--success);">
-                        <span style="color: var(--success); font-weight: bold; font-size: 0.7rem;">GOVERNANCE</span>
-                        <p style="font-weight: 600;">Constitutional Review</p>
+                    <div class="project-card success-border">
+                        <span class="tag-success">GOVERNANCE</span>
+                        <p>Constitutional Review</p>
                     </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="chronicle" class="chronicle-section">
-            <h2 style="font-size: 2.5rem; margin-bottom: 40px;">Movement Chronicles</h2>
-            <div class="achievement-grid">
-                <div class="achievement-card">
-                    <span class="achievement-date">JANUARY 2026</span>
-                    <h3>1,500+ Pathfinders</h3>
-                    <p>Community growth across university faculties.</p>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="no-print">
-        <p>&copy; 2026 The Pathfinder Movement. All Rights Reserved.</p>
+    <footer class="footer-premium">
+        <div class="footer-content">
+            <p>&copy; 2026 The Pathfinder Movement. Designed for Purposeful Impact.</p>
+        </div>
     </footer>
 
     <script src="/script.js"></script>

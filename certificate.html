@@ -8,49 +8,62 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
 </head>
-<body style="background: var(--off-white); padding: 50px;">
+<body class="certificate-body">
 
-    <div class="no-print" style="text-align: center; margin-bottom: 40px; display: flex; justify-content: center; gap: 15px;">
-        <a href="dashboard.html" class="btn-outline" style="text-decoration: none; padding: 15px 30px;">
-            <i class="fas fa-arrow-left"></i> Back to Portal
+    <div class="no-print cert-controls">
+        <a href="dashboard.html" class="btn-glass-dark">
+            <i class="fas fa-arrow-left"></i> <span>Return to Portal</span>
         </a>
-        <button class="btn-primary" onclick="window.print()" style="background: var(--gold); color: var(--navy);">
-            <i class="fas fa-file-pdf"></i> Generate Official PDF
+        <button class="btn-gold-glow" onclick="window.print()">
+            <i class="fas fa-print"></i> <span>Download Official PDF</span>
         </button>
     </div>
 
-    <main class="certificate-preview-card">
-        <div class="logo" style="margin-bottom: 20px; font-size: 1.5rem; letter-spacing: 5px;">PATHFINDER</div>
-        
-        <div style="margin: 30px 0;">
-            <p style="text-transform: uppercase; letter-spacing: 6px; color: var(--slate); font-weight: 600; font-size: 0.75rem;">
-                Commendation of Excellence
-            </p>
-            <h1 class="certificate-title" style="margin: 10px 0;">Master Pathfinder</h1>
-        </div>
-        
-        <p style="font-style: italic; color: var(--slate); margin-bottom: 10px;">This serves to officially recognize that</p>
-        <h2 class="certificate-name">Faith Emmanuel</h2>
-        
-        <div style="max-width: 600px; margin: 20px auto; padding: 20px 0;">
-            <p style="line-height: 2; color: var(--navy); font-size: 1.05rem;">
-                Has successfully completed over <strong>50 Hours</strong> of purposeful leadership and transformative mentorship within the <strong>Pathfinder Movement</strong>. Their dedication to institutional reform and academic advancement has left an indelible holistic impact on our community.
-            </p>
-        </div>
+    <main class="certificate-premium-frame">
+        <div class="certificate-inner-border">
+            
+            <div class="cert-header">
+                <div class="cert-logo">PATHFINDER</div>
+                <div class="cert-subtitle">A Visionary Student-Led Initiative</div>
+            </div>
 
-        <div class="certificate-footer">
-            <div class="signature-line">
-                <span style="font-family: 'Playfair Display'; font-style: italic; color: var(--navy); font-size: 1.1rem;">05 Jan 2026</span>
-                <br><strong>Issue Date</strong>
+            <div class="cert-title-section">
+                <p class="cert-tagline">Commendation of Excellence</p>
+                <h1 class="display-title-lg">Master Pathfinder</h1>
             </div>
-            
-            <div class="certificate-seal">
-                <img src="https://cdn-icons-png.flaticon.com/512/2583/2583344.png" width="90" alt="Official Movement Seal">
+
+            <div class="cert-recipient">
+                <p class="cert-text-light">This serves to officially recognize and certify that</p>
+                <h2 class="recipient-name">Faith Emmanuel</h2>
+                <div class="name-underline"></div>
             </div>
-            
-            <div class="signature-line">
-                <span style="font-family: 'Playfair Display'; font-style: italic; color: var(--navy); font-size: 1.1rem;">S. Pathfinder</span>
-                <br><strong>Director of Secretariat</strong>
+
+            <div class="cert-body">
+                <p>
+                    Has successfully completed over <strong>50 Hours</strong> of purposeful leadership and 
+                    transformative mentorship within the <strong>Pathfinder Movement</strong>. Their dedication 
+                    to institutional reform and academic advancement has left an indelible holistic impact 
+                    on our student community.
+                </p>
+            </div>
+
+            <div class="cert-footer-premium">
+                <div class="footer-sign">
+                    <span class="sign-date">05 Jan 2026</span>
+                    <div class="sign-line"></div>
+                    <strong>Issue Date</strong>
+                </div>
+
+                <div class="cert-seal-container">
+                    <div class="seal-glow"></div>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2583/2583344.png" class="official-seal" alt="Gold Seal">
+                </div>
+
+                <div class="footer-sign">
+                    <span class="sign-name">S. Pathfinder</span>
+                    <div class="sign-line"></div>
+                    <strong>Director of Secretariat</strong>
+                </div>
             </div>
         </div>
     </main>

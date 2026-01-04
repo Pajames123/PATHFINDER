@@ -8,80 +8,103 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
 </head>
-<body style="background: var(--off-white);">
+<body class="dashboard-body">
 
     <div class="dashboard-container">
         <aside class="dashboard-sidebar">
-            <div style="margin-bottom: 40px;">
-                <a href="/" class="logo" style="color: white; font-size: 1.2rem; display: block; margin-bottom: 10px;">Pathfinder</a>
-                <span style="color: var(--gold); font-size: 0.65rem; text-transform: uppercase; letter-spacing: 2px;">Log System</span>
+            <div class="sidebar-brand">
+                <a href="/" class="logo">Pathfinder</a>
+                <span class="portal-version">Log System v9.0</span>
             </div>
 
-            <nav class="sidebar-nav" style="flex-grow: 1;">
-                <a href="dashboard.html" class="sidebar-link"><i class="fas fa-th-large"></i> Overview</a>
-                <a href="mentorship-logs.html" class="sidebar-link active"><i class="fas fa-user-friends"></i> Mentorship Logs</a>
-                <a href="submit-journal.html" class="sidebar-link"><i class="fas fa-pen-nib"></i> Write Journal</a>
-                <a href="certificate.html" class="sidebar-link"><i class="fas fa-award"></i> My Certificates</a>
+            <nav class="sidebar-nav">
+                <a href="dashboard.html" class="sidebar-link">
+                    <i class="fas fa-th-large"></i> <span>Overview</span>
+                </a>
+                <a href="mentorship-logs.html" class="sidebar-link active">
+                    <i class="fas fa-user-friends"></i> <span>Mentorship Logs</span>
+                </a>
+                <a href="submit-journal.html" class="sidebar-link">
+                    <i class="fas fa-pen-nib"></i> <span>Write Journal</span>
+                </a>
+                <a href="certificate.html" class="sidebar-link">
+                    <i class="fas fa-award"></i> <span>Achievement</span>
+                </a>
             </nav>
 
-            <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 20px;">
-                <a href="/" class="sidebar-link" style="color: var(--slate); font-size: 0.85rem;"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            <div class="sidebar-footer">
+                <a href="/" class="logout-link"><i class="fas fa-sign-out-alt"></i> Logout</a>
             </div>
         </aside>
 
-        <main class="dashboard-content" style="padding: 40px;">
-            <header class="welcome-banner" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px;">
-                <div>
-                    <h2 style="font-family: 'Playfair Display'; font-size: 2rem; color: var(--navy);">Mentorship Record</h2>
-                    <p style="margin-top: 5px;">Verified Impact: <span class="hours-badge">42.5 Total Hours</span></p>
+        <main class="dashboard-content">
+            <header class="dashboard-header">
+                <div class="welcome-text">
+                    <h2 class="display-title-sm">Mentorship Record</h2>
+                    <p class="status-indicator">
+                        Verified Impact: <span class="badge-gold-text">42.5 Total Hours</span>
+                    </p>
                 </div>
-                <button class="btn-primary" id="logHoursBtn" style="background: var(--gold); color: var(--navy);">+ Log New Session</button>
+                <button class="btn-gold-sm" id="logHoursBtn">
+                    <i class="fas fa-plus"></i> Log New Session
+                </button>
             </header>
 
-            
-
-            <div class="log-container">
-                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
-                    <h3 style="font-family: 'Playfair Display'; color: var(--navy);">Service History</h3>
-                    <span style="font-size: 0.8rem; color: var(--slate);"><i class="fas fa-filter"></i> Filter by Date</span>
+            <div class="glass-table-container">
+                <div class="table-header-flex">
+                    <h3 class="section-title-sm">Service History</h3>
+                    <button class="filter-link"><i class="fas fa-filter"></i> Filter by Date</button>
                 </div>
                 
-                <table class="log-table">
+                <table class="log-table-premium">
                     <thead>
                         <tr>
                             <th>Date</th>
                             <th>Program / School</th>
-                            <th>Hours</th>
-                            <th>Status</th>
+                            <th>Duration</th>
+                            <th>Verification Status</th>
                         </tr>
                     </thead>
                     <tbody>
-                        <tr>
+                        <tr class="glass-row">
                             <td>Jan 02, 2026</td>
-                            <td style="font-weight: 600;">Secondary School Outreach (Heritage High)</td>
-                            <td>4.0</td>
-                            <td><span class="status-indicator status-verified"></span> <span style="color: var(--success); font-weight: 600;">Verified</span></td>
+                            <td class="program-title">Secondary School Outreach (Heritage High)</td>
+                            <td class="hours-cell">4.0 hrs</td>
+                            <td>
+                                <div class="status-pill verified">
+                                    <i class="fas fa-check-circle"></i> Verified
+                                </div>
+                            </td>
                         </tr>
-                        <tr>
+                        <tr class="glass-row">
                             <td>Dec 28, 2025</td>
-                            <td style="font-weight: 600;">1-on-1 Peer Tutoring (Contract Law)</td>
-                            <td>2.5</td>
-                            <td><span class="status-indicator status-verified"></span> <span style="color: var(--success); font-weight: 600;">Verified</span></td>
+                            <td class="program-title">1-on-1 Peer Tutoring (Contract Law)</td>
+                            <td class="hours-cell">2.5 hrs</td>
+                            <td>
+                                <div class="status-pill verified">
+                                    <i class="fas fa-check-circle"></i> Verified
+                                </div>
+                            </td>
                         </tr>
-                        <tr>
+                        <tr class="glass-row">
                             <td>Jan 04, 2026</td>
-                            <td style="font-weight: 600;">Advocacy Workshop (Main Hall)</td>
-                            <td>3.0</td>
-                            <td><span class="status-indicator status-pending"></span> <span style="color: var(--gold); font-weight: 600;">Pending Audit</span></td>
+                            <td class="program-title">Advocacy Workshop (Main Hall)</td>
+                            <td class="hours-cell">3.0 hrs</td>
+                            <td>
+                                <div class="status-pill pending">
+                                    <i class="fas fa-hourglass-half"></i> Pending Audit
+                                </div>
+                            </td>
                         </tr>
                     </tbody>
                 </table>
             </div>
 
-            <footer style="margin-top: 40px; padding: 20px; background: rgba(194, 163, 93, 0.05); border-radius: 4px; border-left: 4px solid var(--gold);">
-                <p style="font-size: 0.85rem; color: var(--navy);">
-                    <strong>Note:</strong> Sessions marked as <em>Pending Audit</em> are reviewed by the Pathfinder Secretariat within 48 hours. Ensure you have your attendance slip scanned.
-                </p>
+            <footer class="audit-notice-card">
+                <div class="notice-icon"><i class="fas fa-info-circle"></i></div>
+                <div class="notice-text">
+                    <p><strong>Security Note:</strong> Sessions marked as <em>Pending Audit</em> are reviewed by the Pathfinder Secretariat within 48 hours. Ensure your attendance slip is uploaded in the journal section for verification.</p>
+                </div>
             </footer>
         </main>
     </div>
